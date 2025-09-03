@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Booking backend service"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "fastapi>=0.116.1",
+    "fastapi-crudrouter>=0.8.6",
+    "fastapi-pagination>=0.14.1",
+    "psycopg[binary]>=3.2.9",
+    "pydantic-settings>=2.10.1",
+    "sqlmodel>=0.0.24",
+    "uvicorn>=0.35.0",
+]
